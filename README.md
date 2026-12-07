@@ -1,8 +1,8 @@
 # *Helicobacter pylori* in Kazakhstan — analysis code & literature
 
-![Illustration of Helicobacter pylori on the gastric lining with immune cells and an island coast behind](assets/banner.webp)
+![A curved teal H. pylori bacterium with flagella above the gastric lining, with mountains near Almaty in the background](assets/banner.webp)
 
-*Artwork reused from [Kaisar's research website](https://kays3.github.io/). AI-generated illustration, not a scientific result.*
+*Concept illustration created with OpenAI image generation for the Kazakhstan study.*
 
 Reproducible analysis code and a curated literature base for the published study:
 
